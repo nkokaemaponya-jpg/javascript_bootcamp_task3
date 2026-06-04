@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup in the site</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding:20px;
+            background-color:#e2aeae;
+      
+        }
+
+        .form-group{
+            margin-bottom:15px;
+            
+        }
+
+        .error{
+            color:red;
+            margin-left:10px; 
+            font-size:14px;
+        }
+
+        input.error-border{
+            border:2px solid red;
+        }
+
+        h2{
+    
+            color:#cc0099;
+            font-family: lucida handwriting;
+        }
+         h1{
+    
+            color:#cc0099;
+            font-family: lucida handwriting;
+        }
+        hr{
+    
+            color:#cc0099;
+            border: 2px solid #cc0099;
+              
+        }
+
+         nav{
+            background-color:#ff99cc;
+            padding:10px;
+        }
+         nav a{
+            color:#fff;
+            text-decoration:none;
+            margin:0 10px;
+            font-weight:bold;
+        }
+
+         nav a:hover{
+            text-decoration:underline;
+        }
+
+        button{
+            padding:10px 15px;
+            margin-top:10px;
+            background-color:#ff99cc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="images/logo.jpeg" alt="GODDESS PAGENTS" style="height: 50px; margin-left: 15px;">
+        <span> 
+            <h1 style="display:inline-block; margin-left: 10px;">GODDESS PAGENTS</h1>
+        </span>
+        <span style="float:right">
+               
+            <a href="home.html">Home</a>
+            <a href="about us.html">About us</a> 
+            <a href="contact us.html">Contact us</a>
+    </span>
+        </nav>
+    </header>
+    <hr>
+     <h2>Signup</h2>
+
+    <form id="signupForm">
+
+        <div class="form-group">
+            <input type="text" id="username" placeholder="Username">
+            <span class="error" id="usernameError"></span>
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="email" placeholder="Email">
+            <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <input type="password" id="password" placeholder="Password">
+            <span class="error" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">Accept Terms and Conditions</label>
+            <span class="error" id="termsError"></span>
+        </div>
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+
+    <br>
+
+    <button id="resendBtn" disabled>
+        Resend Verification (10)
+    </button>
+<hr>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
